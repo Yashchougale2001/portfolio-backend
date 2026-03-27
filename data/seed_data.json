@@ -1,0 +1,152 @@
+{
+  "resume": {
+    "full_name": "Yash Chougale",
+    "title": "Software Engineer / Full Stack Developer",
+    "summary": "Passionate Software Engineer with hands-on experience in full-stack development, AI/ML systems, and cloud infrastructure. Skilled in building production-grade applications using Java, Spring Boot, React.js, Python, and FastAPI. Currently working as a Trainee Engineer (AI) at Cumulus Systems, focusing on LLM integration, RAG pipelines, and agentic AI architectures. Previously interned at Codiastic Software building React.js applications. Strong foundation in system design, REST API architecture, and database engineering.",
+    "experience": [
+      {
+        "role": "Trainee Engineer — AI Engineer",
+        "company": "Cumulus Systems",
+        "duration": "2024 – Present",
+        "description": "Building LLM-powered applications, RAG pipelines with LangChain/LangGraph, and production AI systems. Working on agentic chatbot architectures, vector databases, and model evaluation frameworks.",
+        "type": "current"
+      },
+      {
+        "role": "Trainee Web Developer — React.js Intern",
+        "company": "Codiastic Software",
+        "duration": "2023 – 2024",
+        "description": "Developed responsive web applications using React.js, implemented component-based architectures, integrated REST APIs, and collaborated on UI/UX design and frontend performance optimization.",
+        "type": "past"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Engineering",
+        "field": "Computer Science / Information Technology",
+        "institution": "University (Update with your university)",
+        "year": "2024"
+      }
+    ],
+    "skills": {
+      "Languages": ["Java", "Python", "JavaScript", "TypeScript", "SQL"],
+      "Backend": ["Spring Boot", "FastAPI", "REST APIs", "Microservices"],
+      "Frontend": ["React.js", "Next.js", "Tailwind CSS", "HTML/CSS"],
+      "AI/ML": ["LangChain", "LangGraph", "RAG", "OpenCV", "LSTM", "GRU", "Transformers"],
+      "Databases": ["PostgreSQL", "MySQL", "ChromaDB", "Vector Databases"],
+      "Cloud & DevOps": ["AWS", "Docker", "Git", "CI/CD"],
+      "Tools": ["VS Code", "IntelliJ IDEA", "Postman", "Figma"]
+    },
+    "certifications": [
+      {
+        "name": "AWS Cloud Foundations",
+        "issuer": "Amazon Web Services",
+        "year": "2024"
+      }
+    ],
+    "contact_info": {
+      "email": "yashachougale2001@gmail.com",
+      "github": "https://github.com/Yashchougale2001",
+      "linkedin": "https://www.linkedin.com/in/yashchougale2001/",
+      "website": "https://Yashchougale2001.dev"
+    }
+  },
+  "projects": [
+    {
+      "title": "LLM Production Reliability Platform",
+      "slug": "llm-reliability-platform",
+      "short_description": "Full-stack role-based agentic RAG chatbot with LangChain, LangGraph, and Groq for enterprise LLM reliability monitoring.",
+      "long_description": "A comprehensive platform for monitoring and ensuring the reliability of LLM deployments in production. Features include role-based access control, an agentic RAG chatbot that can query documentation and system metrics, automated alerting pipelines, and a real-time dashboard for model performance tracking. Built with a multi-agent architecture using LangGraph for complex reasoning chains.",
+      "tech_stack": ["Python", "FastAPI", "LangChain", "LangGraph", "Groq", "ChromaDB", "React.js", "PostgreSQL", "Docker"],
+      "github_url": "https://github.com/Yashchougale2001/orchestration-platform",
+      "live_url": null,
+      "image_url": "/images/projects/llm-platform.png",
+      "challenges": "Designing a multi-agent system with proper state management across complex reasoning chains. Implemented LangGraph for orchestrating agent handoffs and maintaining conversation context across different retrieval strategies. Solved token limit issues with recursive summarization and dynamic context window management.",
+      "key_features": ["Agentic RAG architecture", "Role-based access control", "Multi-agent LangGraph pipeline", "Real-time LLM monitoring", "Automated alerting", "Vector search with ChromaDB"],
+      "performance_metrics": {"response_time_p95": "1.2s", "retrieval_accuracy": "92%", "uptime": "99.5%"},
+      "system_design": "Microservice architecture with FastAPI backend, React frontend, PostgreSQL for structured data, ChromaDB for vector embeddings. LangGraph orchestrates a multi-node pipeline: query classification → intent routing → multi-source retrieval → response synthesis → fact verification.",
+      "category": "ai",
+      "is_featured": true,
+      "display_order": 1
+    },
+    {
+      "title": "SpendWise — Expense Tracker",
+      "slug": "spendwise-expense-tracker",
+      "short_description": "Full-stack expense tracking application with rich data visualizations built with Java, Spring Boot, and Chart.js.",
+      "long_description": "A production-ready expense tracking application that helps users manage personal finances. Features include CRUD operations for expenses, category-wise breakdown, monthly/yearly analytics with interactive Chart.js visualizations, budget limit alerts, and export functionality. Built with clean architecture principles and RESTful API design.",
+      "tech_stack": ["Java", "Spring Boot", "MySQL", "Chart.js", "HTML/CSS", "JavaScript", "REST API"],
+      "github_url": "https://github.com/Yashchougale2001/spendwise",
+      "live_url": null,
+      "image_url": "/images/projects/spendwise.png",
+      "challenges": "Implementing efficient database queries for aggregation across large datasets. Used Spring Data JPA custom queries with pagination and database-level aggregation instead of application-level processing, reducing response time by 60%.",
+      "key_features": ["CRUD expense management", "Category-wise analytics", "Interactive Chart.js dashboards", "Budget alerts", "Monthly/yearly reports", "REST API architecture"],
+      "performance_metrics": {"api_response_avg": "45ms", "database_queries_optimized": "15+"},
+      "system_design": "Layered architecture with Controller → Service → Repository pattern. MySQL database with indexed columns for frequent query patterns. RESTful API with proper HTTP status codes and error handling.",
+      "category": "fullstack",
+      "is_featured": true,
+      "display_order": 2
+    },
+    {
+      "title": "Fortel — Stock Market Price Prediction",
+      "slug": "fortel-stock-prediction",
+      "short_description": "Deep learning stock price prediction system using LSTM and GRU neural networks with real-time market data.",
+      "long_description": "An AI-powered stock market prediction platform that uses deep learning models (LSTM and GRU) to forecast stock prices. Features include real-time data ingestion from market APIs, feature engineering with technical indicators, model comparison dashboards, and prediction confidence intervals. Implements walk-forward validation for robust model evaluation.",
+      "tech_stack": ["Python", "TensorFlow", "Keras", "LSTM", "GRU", "Pandas", "NumPy", "Matplotlib", "Scikit-learn"],
+      "github_url": "https://github.com/Yashchougale2001/stock_price_prediction",
+      "live_url": null,
+      "image_url": "/images/projects/fortel.png",
+      "challenges": "Handling sequential dependencies in financial time series data. Implemented custom data pipelines with sliding window approach, feature scaling with MinMaxScaler, and hyperparameter tuning using grid search. Compared LSTM vs GRU performance across multiple stock tickers.",
+      "key_features": ["LSTM & GRU models", "Technical indicator engineering", "Walk-forward validation", "Model comparison dashboard", "Prediction confidence intervals", "Real-time data pipeline"],
+      "performance_metrics": {"mape": "3.2%", "directional_accuracy": "67%"},
+      "system_design": "Data pipeline: Market API → Feature Engineering → Model Training → Prediction → Visualization. Separate modules for data collection, preprocessing, model training, and inference.",
+      "category": "ai",
+      "is_featured": true,
+      "display_order": 3
+    },
+    {
+      "title": "SmartCam — Computer Vision Application",
+      "slug": "smartcam-computer-vision",
+      "short_description": "Real-time computer vision application using OpenCV for object detection, face recognition, and image processing.",
+      "long_description": "A computer vision application leveraging OpenCV for real-time video stream processing. Implements multiple vision pipelines including face detection with Haar cascades, object tracking, edge detection, and custom image filters. Features a modular architecture allowing easy addition of new processing pipelines.",
+      "tech_stack": ["Python", "OpenCV", "NumPy", "Haar Cascades", "Image Processing"],
+      "github_url": "https://github.com/Yashchougale2001/Expression-Driven-Capture",
+      "live_url": null,
+      "image_url": "/images/projects/smartcam.png",
+      "challenges": "Optimizing real-time video processing to maintain 30+ FPS. Used multi-threading for frame capture and processing separation, implemented frame skipping for heavy operations, and optimized detection regions using ROI cropping.",
+      "key_features": ["Real-time face detection", "Object tracking", "Edge detection filters", "Modular pipeline architecture", "Multi-threaded processing", "ROI optimization"],
+      "performance_metrics": {"fps": "30+", "detection_accuracy": "95%"},
+      "system_design": "Pipeline architecture: Frame Capture → Preprocessing → Detection/Processing → Rendering. Multi-threaded design with separate capture and processing threads communicating via thread-safe queues.",
+      "category": "ai",
+      "is_featured": false,
+      "display_order": 4
+    },
+    {
+      "title": "Text2Pic — AI Image Generation",
+      "slug": "text2pic-ai-image-gen",
+      "short_description": "AI-powered web application that generates images from text descriptions using the ChatGPT/DALL-E API.",
+      "long_description": "A web application that enables users to generate images from natural language descriptions using OpenAI's DALL-E API. Features include prompt history, image gallery with download capability, prompt enhancement suggestions, and responsive design. Implements proper API rate limiting and error handling for production reliability.",
+      "tech_stack": ["Python", "FastAPI", "OpenAI API", "DALL-E", "HTML/CSS", "JavaScript"],
+      "github_url": "https://github.com/Yashchougale2001/text2pic",
+      "live_url": null,
+      "image_url": "/images/projects/text2pic.png",
+      "challenges": "Managing API rate limits and costs while providing a smooth user experience. Implemented request queuing, response caching for identical prompts, and graceful degradation when API limits are reached.",
+      "key_features": ["Text-to-image generation", "Prompt history", "Image gallery", "Download capability", "Rate limit management", "Response caching"],
+      "performance_metrics": {"avg_generation_time": "8s", "cache_hit_rate": "25%"},
+      "system_design": "Client → FastAPI Backend → OpenAI API. Backend handles authentication, rate limiting, prompt validation, and response caching. Images stored temporarily with configurable TTL.",
+      "category": "ai",
+      "is_featured": false,
+      "display_order": 5
+    }
+  ],
+  "chatbot_documents": [
+    {
+      "title": "About Yash — Professional Overview",
+      "content": "Yash Chougale is a Software Engineer and Full Stack Developer based in India. He specializes in Java, Spring Boot, React.js, Python, and FastAPI. He has experience in AI/ML engineering, including building RAG pipelines, working with LangChain and LangGraph, and deploying LLM-powered applications. He is currently working as a Trainee Engineer (AI) at Cumulus Systems, where he builds production AI systems. Previously, he interned at Codiastic Software as a React.js developer. Yash is passionate about system design, backend engineering, and building intelligent applications.",
+      "doc_type": "custom"
+    },
+    {
+      "title": "Technical Philosophy",
+      "content": "Yash believes in writing clean, maintainable code following SOLID principles. He advocates for proper system architecture with clear separation of concerns, comprehensive API design, and thorough testing. He values production-readiness — every project should have proper error handling, logging, monitoring, and documentation. He is constantly learning and exploring new technologies, particularly in the AI/LLM space.",
+      "doc_type": "custom"
+    }
+  ]
+}

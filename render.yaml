@@ -1,0 +1,43 @@
+services:
+  - type: web
+    name: yash-portfolio-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DEBUG
+        value: "false"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: portfolio
+          property: connectionString
+      - key: SECRET_KEY
+        generateValue: true
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GITHUB_USERNAME
+        value: Yashchougale2001
+      - key: GITHUB_TOKEN
+        sync: false
+      - key: ADMIN_EMAIL
+        value: yash@chougale.dev
+      - key: ADMIN_USERNAME
+        value: yash
+      - key: Yash2001@
+        sync: false
+      - key: CORS_ORIGINS
+        value: '["https://yashchougale.dev","https://www.yashchougale.dev","https://yash-portfolio.vercel.app"]'
+    healthCheckPath: /api/v1/health
+    autoDeploy: true
+
+databases:
+  - name: portfolio-db
+    plan: free
+    databaseName: portfolio_db
+    user: yash
+    DATABASE_URL: postgresql+asyncpg://yash:npg_M27XKsHWLYGy@ep-falling-moon-amdadnlo-pooler.c-5.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require

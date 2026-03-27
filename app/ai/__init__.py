@@ -1,0 +1,1 @@
+"""AI subsystem — RAG engine, vector store, LangGraph pipeline."""
